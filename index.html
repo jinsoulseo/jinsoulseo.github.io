@@ -121,28 +121,32 @@
 
     <h3 class="group">Work in Progress</h3>
     <article class="paper">
-      <p class="title">Racing to Release: The Timing of AI Model Launches under Competition</p>
+      <p class="title">Slowing Down Together: Compute Allocation and Competition among AI Labs</p>
       <p class="meta jmp">Job Market Paper</p>
       <details>
         <summary>Abstract</summary>
         <p>
-          As AI labs release frontier models ever faster, Anthropic's CEO, Dario Amodei, has
-          called on them to slow down together, so that each lab takes adequate time to
-          safeguard its models. Coordination matters because a lab that slows alone loses users
-          to its rivals. This paper studies when such a pacing agreement is profitable for the
-          labs. I develop a dynamic oligopoly model in which each lab decides when to release
-          and uses a given computing capacity both to serve its users and to develop its next
-          model. A release brings users and revenue sooner, but it incurs post-training and
-          testing costs, and serving the new demand leaves less compute for the next model. I
-          estimate the model on a new dataset that tracks the releases of 422 models from
-          fifteen labs, from November 2022 to November 2026, and links them to quality scores,
-          launch prices and OpenRouter's daily usage rankings. In counterfactual simulations, I
-          compare each lab's profit under a pacing agreement, under competition and after
-          breaking the agreement. These comparisons show whether the agreement is profitable for
-          the labs and whether a lab would gain by breaking it. A U.S. antitrust waiver, which
-          Amodei requests, would allow such an agreement but would not bind labs abroad. I
-          therefore test how both results vary with the capability of those labs. The results
-          show when permission to coordinate is enough for a pacing agreement to hold.
+          This paper studies how frontier AI labs allocate compute between serving users
+          (inference) and R&amp;D. Chipmakers and cloud providers have little capacity to sell at
+          short notice, so labs buy most compute well in advance. Each lab therefore trades
+          revenue now against revenue later: every user it serves leaves less compute to build its
+          next model. I ask two questions about this trade-off. First, how does competition shape
+          it? A rival's release takes users from a lab but frees the compute that served them, so
+          the net effect depends on whether the marginal value of compute is higher in inference
+          or in R&amp;D. Second, who gains and who loses if rival labs coordinate to slow down for
+          safety? In September 2026, Anthropic's chief executive, Dario Amodei, proposed that labs
+          slow capability advances; six days later, customers sued four labs, alleging that they
+          had agreed to slow innovation. To answer these questions, I first estimate demand for
+          314 models by 15 labs from their quality scores and their usage and prices on
+          OpenRouter; the estimates give the revenue that a release brings. I then estimate a
+          dynamic game of R&amp;D and release between OpenAI and Anthropic, using their 29
+          releases from 2023 to 2026 that raised either lab's best score on the Epoch Capabilities
+          Index. In counterfactuals, these two labs agree to slow down while others do not. I
+          quantify how the agreement changes the profit of each lab, consumer surplus and total
+          welfare, and map how the sign of each change depends on the marginal value of compute in
+          inference relative to R&amp;D and on how fast other labs advance. For antitrust, the
+          paper shows how to tell whether the two labs pay for safety themselves or raise their
+          profits at users' expense, as under an anticompetitive restraint.
         </p>
       </details>
     </article>
